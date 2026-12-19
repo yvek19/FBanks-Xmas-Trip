@@ -1,9 +1,5 @@
-<!doctype html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>費爾班克斯聖誕極光之旅</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fairbanks Christmas Aurora Trip</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,7 +77,7 @@ section{display:flex;flex-direction:column;gap:14px}
 .sec-head svg{width:36px;height:36px;flex:none}
 .sec-head h2{font-size:24px}
 .sub-note{font-size:13px;color:var(--ink-soft);align-self:flex-end;padding-bottom:4px}
-.sec-head .en{font-size:12px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;margin-left:auto}
+.sec-head .en{display:none;font-size:12px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;margin-left:auto}
 .card{background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--r);padding:18px}
 .muted{color:var(--ink-soft);font-size:13px}
 .ink{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
@@ -402,10 +398,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 </style>
 
 <!-- ================= 選單 ================= -->
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-</head>
-<body>
-<nav class="nav" aria-label="主選單">
+<nav class="nav" aria-label="Main menu">
   <div class="nav-in">
     <svg class="nav-logo" viewBox="0 0 40 40" aria-hidden="true">
       <circle cx="20" cy="20" r="17" fill="#A8D3E6" class="ink"/>
@@ -414,25 +407,25 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
       <circle cx="20" cy="8" r="2.6" fill="#F6D27A" class="ink"/>
     </svg>
     <div class="nav-links">
-      <a href="#home">首頁</a>
-      <a href="#flights">航班</a>
-      <a href="#plan">行程</a>
-      <a href="#members">成員</a>
-      <a href="#recs">推薦</a>
-      <a href="#map">地圖</a>
-      <a href="#todo">清單</a>
-      <a href="#stay">住宿</a>
-      <a href="#tips">提醒</a>
+      <a href="#home">Home</a>
+      <a href="#flights">Flights</a>
+      <a href="#plan">Plan</a>
+      <a href="#members">Crew</a>
+      <a href="#recs">Picks</a>
+      <a href="#map">Map</a>
+      <a href="#todo">List</a>
+      <a href="#stay">Stay</a>
+      <a href="#tips">Tips</a>
     </div>
   </div>
 </nav>
 
 <main>
 <!-- ================= 首頁 ================= -->
-<section id="v-home" class="view" aria-label="首頁">
+<section id="v-home" class="view" aria-label="Home">
   <div class="card hero">
     <div class="hero-sky"><canvas id="heroAurora" aria-hidden="true"></canvas>
-    <svg class="hero-art" viewBox="0 0 360 230" role="img" aria-label="雪地上的聖誕老人屋、聖誕樹、極光與狗拉雪橇插圖">
+    <svg class="hero-art" viewBox="0 0 360 230" role="img" aria-label="Illustration of Santa Claus House, a Christmas tree, the aurora and a dog sled in the snow">
       <!-- 月亮與星星 -->
       <g class="float"><circle cx="314" cy="38" r="14" fill="#F6D27A" class="ink"/><circle cx="320" cy="33" r="13" fill="#E3F1F7"/></g>
       <circle class="tw" cx="40" cy="22" r="2.4" fill="#F6D27A"/>
@@ -519,23 +512,23 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     </div>
     <div class="hero-body">
       <p class="eyebrow">ALASKA · FAIRBANKS · 2026</p>
-      <h1>阿拉斯加<br><span class="hl">聖誕極光之旅</span></h1>
+      <h1>Alaska<br><span class="hl">Christmas Aurora Trip</span></h1>
       <div class="chips">
         <span class="chip">📅 12/20 – 12/25</span>
-        <span class="chip">👥 12 人</span>
-        <button type="button" class="chip aurora-btn" id="auroraBtn">✨ 召喚極光</button>
+        <span class="chip">👥 12 people</span>
+        <button type="button" class="chip aurora-btn" id="auroraBtn">✨ Summon the aurora</button>
       </div>
       <div class="count-label">
-        <span id="countTitle">距離出發還有</span>
-        <span class="muted">以阿拉斯加時間 12/20 00:00 計</span>
+        <span id="countTitle">Countdown to the trip</span>
+        <span class="muted">Alaska time, 12/20 00:00</span>
       </div>
       <div class="count" id="count" aria-live="off">
-        <div><b id="cD">--</b><span>天</span></div>
-        <div><b id="cH">--</b><span>時</span></div>
-        <div><b id="cM">--</b><span>分</span></div>
-        <div><b id="cS">--</b><span>秒</span></div>
+        <div><b id="cD">--</b><span>days</span></div>
+        <div><b id="cH">--</b><span>hrs</span></div>
+        <div><b id="cM">--</b><span>min</span></div>
+        <div><b id="cS">--</b><span>sec</span></div>
       </div>
-      <nav class="quick" id="quick" aria-label="快速前往"></nav>
+      <nav class="quick" id="quick" aria-label="Quick links"></nav>
     </div>
   </div>
 </section>
@@ -544,39 +537,39 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-flights" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#A8D3E6" class="ink"/><path d="M10 27 L38 17 L35 23 L25 27 L29 36 L26 37 L19 29 L13 31Z" fill="#FFFFFF" class="ink" stroke-width="2"/></svg>
-    <h2>航班</h2><span class="en">Flights</span>
+    <h2>Flights</h2><span class="en">Flights</span>
   </div>
   <div class="grid-2">
     <article class="card flight out" data-card="out">
-      <div class="ticket-top"><span class="badge">去程 ✈︎</span><button class="edit-btn" type="button">編輯</button></div>
+      <div class="ticket-top"><span class="badge">Outbound ✈︎</span><button class="edit-btn" type="button">Edit</button></div>
       <div class="route">
-        <div><div class="code" data-field="out-from-code">SEA</div><div class="city" data-field="out-from-city">西雅圖</div></div>
+        <div><div class="code" data-field="out-from-code">SEA</div><div class="city" data-field="out-from-city">Seattle</div></div>
         <svg viewBox="0 0 56 28" aria-hidden="true"><path d="M2 20 Q28 0 54 20" fill="none" stroke="#3E3A39" stroke-width="2" stroke-dasharray="3 4"/><path d="M22 12 L36 8 L34 11 L30 12 L32 17 L30 17 L27 13 L24 14Z" fill="#F6D27A" class="ink" stroke-width="1.6"/></svg>
-        <div class="r"><div class="code">FAI</div><div class="city">費爾班克斯</div></div>
+        <div class="r"><div class="code">FAI</div><div class="city">Fairbanks</div></div>
       </div>
       <div class="fields">
-        <div class="field"><label>日期</label><span data-field="out-date">12/20 – 12/21</span></div>
-        <div class="field"><label>航班</label><span data-field="out-no">待填</span></div>
-        <div class="field"><label>起飛</label><span data-field="out-dep">待填</span></div>
-        <div class="field"><label>抵達</label><span data-field="out-arr">待填</span></div>
-        <div class="field"><label>轉機</label><span data-field="out-via">待填（例：SEA / ANC）</span></div>
-        <div class="field"><label>訂位代號</label><span data-field="out-pnr">待填</span></div>
+        <div class="field"><label>Date</label><span data-field="out-date">12/20 – 12/21</span></div>
+        <div class="field"><label>Flight</label><span data-field="out-no">TBA</span></div>
+        <div class="field"><label>Departs</label><span data-field="out-dep">TBA</span></div>
+        <div class="field"><label>Arrives</label><span data-field="out-arr">TBA</span></div>
+        <div class="field"><label>Connection</label><span data-field="out-via">TBA (e.g. SEA / ANC)</span></div>
+        <div class="field"><label>Booking ref</label><span data-field="out-pnr">TBA</span></div>
       </div>
     </article>
     <article class="card flight back" data-card="back">
-      <div class="ticket-top"><span class="badge">回程 ✈︎</span><button class="edit-btn" type="button">編輯</button></div>
+      <div class="ticket-top"><span class="badge">Return ✈︎</span><button class="edit-btn" type="button">Edit</button></div>
       <div class="route">
-        <div><div class="code">FAI</div><div class="city">費爾班克斯</div></div>
+        <div><div class="code">FAI</div><div class="city">Fairbanks</div></div>
         <svg viewBox="0 0 56 28" aria-hidden="true"><path d="M2 20 Q28 0 54 20" fill="none" stroke="#3E3A39" stroke-width="2" stroke-dasharray="3 4"/><path d="M22 12 L36 8 L34 11 L30 12 L32 17 L30 17 L27 13 L24 14Z" fill="#F6D27A" class="ink" stroke-width="1.6"/></svg>
         <div class="r"><div class="code" data-field="back-to-code"></div><div class="city" data-field="back-to-city">Welcome Everyone to Las Vegas</div></div>
       </div>
       <div class="fields">
-        <div class="field"><label>日期</label><span data-field="back-date">待定</span></div>
-        <div class="field"><label>航班</label><span data-field="back-no">待填</span></div>
-        <div class="field"><label>起飛</label><span data-field="back-dep">待填</span></div>
-        <div class="field"><label>抵達</label><span data-field="back-arr">待填</span></div>
-        <div class="field"><label>轉機</label><span data-field="back-via">待填</span></div>
-        <div class="field"><label>訂位代號</label><span data-field="back-pnr">待填</span></div>
+        <div class="field"><label>Date</label><span data-field="back-date">TBD</span></div>
+        <div class="field"><label>Flight</label><span data-field="back-no">TBA</span></div>
+        <div class="field"><label>Departs</label><span data-field="back-dep">TBA</span></div>
+        <div class="field"><label>Arrives</label><span data-field="back-arr">TBA</span></div>
+        <div class="field"><label>Connection</label><span data-field="back-via">TBA</span></div>
+        <div class="field"><label>Booking ref</label><span data-field="back-pnr">TBA</span></div>
       </div>
     </article>
   </div>
@@ -586,9 +579,9 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-plan" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="33" rx="7" fill="#FFFFFF" class="ink"/><path d="M6 19 H42" class="ink"/><path d="M15 5 v8 M33 5 v8" class="ink"/><path d="M6 16 v-0 q0 -7 7 -7 h22 q7 0 7 7 v3 H6Z" fill="#F2A497" class="ink"/><circle cx="24" cy="30" r="5" fill="#F6D27A" class="ink" stroke-width="2"/></svg>
-    <h2>每日行程</h2><span class="sub-note">（都可再更改）</span><span class="en">Itinerary</span>
+    <h2>Daily Plan</h2><span class="sub-note">(subject to change)</span><span class="en">Itinerary</span>
   </div>
-  <div class="tabs" role="tablist" id="tabs" aria-label="選擇日期"></div>
+  <div class="tabs" role="tablist" id="tabs" aria-label="Choose a day"></div>
   <div class="day" id="day" role="tabpanel" aria-live="polite"></div>
 </section>
 
@@ -596,10 +589,10 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-members" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="18" r="7" fill="#F6D27A" class="ink"/><circle cx="31" cy="18" r="7" fill="#F2A497" class="ink"/><path d="M4 42 q2 -14 13 -14 q11 0 13 14Z" fill="#A8D3E6" class="ink"/><path d="M18 42 q2 -14 13 -14 q11 0 13 14Z" fill="#B9DAA5" class="ink"/></svg>
-    <h2>成員</h2><span class="en">Crew</span>
+    <h2>The Crew</h2><span class="en">Crew</span>
   </div>
   <div class="members" id="members"></div>
-  <div class="sec-head sub"><h2>隱藏版</h2><span class="en">Mystery box</span></div>
+  <div class="sec-head sub"><h2>Secret Members</h2><span class="en">Mystery box</span></div>
   <div class="members three" id="mystery"></div>
 </section>
 
@@ -607,10 +600,10 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-recs" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1Z" fill="#F6D27A" class="ink"/></svg>
-    <h2>推薦</h2><span class="en">Picks</span>
+    <h2>Picks</h2><span class="en">Picks</span>
   </div>
-  <div class="seg" role="tablist" id="recTabs" aria-label="推薦分類"></div>
-  <p class="note-box">建議都先打電話訂位。冬天營業時間常變動。</p>
+  <div class="seg" role="tablist" id="recTabs" aria-label="Pick categories"></div>
+  <p class="note-box">Call ahead to book. Winter hours change often.</p>
   <div class="rec-list" id="recList"></div>
 </section>
 
@@ -618,34 +611,34 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-map" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44 C12 30 9 24 9 18 a15 15 0 0 1 30 0 c0 6 -3 12 -15 26Z" fill="#F2A497" class="ink"/><circle cx="24" cy="18" r="6" fill="#FFFFFF" class="ink" stroke-width="2"/></svg>
-    <h2>地圖</h2><span class="en">Map</span>
+    <h2>Map</h2><span class="en">Map</span>
   </div>
-  <div class="seg" id="mapFilters" aria-label="地圖篩選"></div>
-  <div class="zoom" id="mapZoom" aria-label="地圖範圍"></div>
+  <div class="seg" id="mapFilters" aria-label="Map filters"></div>
+  <div class="zoom" id="mapZoom" aria-label="Map range"></div>
   <div class="card map-card">
-    <div class="map-wrap"><svg id="mapSvg" viewBox="0 0 400 258" role="img" aria-label="費爾班克斯地區地圖，標出行程與推薦地點"></svg></div>
+    <div class="map-wrap"><svg id="mapSvg" viewBox="0 0 400 258" role="img" aria-label="Map of the Fairbanks area with our stops and picks"></svg></div>
     <div class="map-legend">
-      <span><i style="--c:#F2A497;border-radius:3px"></i>Airbnb／行程</span><span><i style="--c:#F6D27A"></i>餐廳</span><span><i style="--c:#B9DAA5"></i>景點</span><span><i style="--c:#A8D3E6"></i>極光點</span>
+      <span><i style="--c:#F2A497;border-radius:3px"></i>Airbnb / Plan</span><span><i style="--c:#F6D27A"></i>Food</span><span><i style="--c:#B9DAA5"></i>Sights</span><span><i style="--c:#A8D3E6"></i>Aurora spots</span>
     </div>
   </div>
   <div class="card place-card" id="placeCard" aria-live="polite"></div>
   <ol class="place-list" id="placeList"></ol>
-  <p class="map-foot">依真實經緯度繪製的簡化地圖，道路與河流是大概走向。「市區」看 Airbnb 附近，「大範圍」看聖誕老人屋和極光點。</p>
+  <p class="map-foot">A simplified map drawn from real coordinates. Roads and rivers are approximate. Use “Town” for the Airbnb area and “Wide” for Santa Claus House and the aurora spots.</p>
 </section>
 
 <!-- ================= 待辦清單 ================= -->
 <section id="v-todo" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="6" width="30" height="38" rx="6" fill="#FFFFFF" class="ink"/><rect x="17" y="3" width="14" height="7" rx="3" fill="#F6D27A" class="ink" stroke-width="2"/><path d="M15 20 l3 3 5 -6 M15 32 l3 3 5 -6" class="ink" fill="none" stroke-width="2"/><path d="M27 21 h6 M27 33 h6" class="ink" stroke-width="2"/></svg>
-    <h2>待辦清單</h2><span class="en">To-do</span>
+    <h2>Checklist</h2><span class="en">To-do</span>
   </div>
   <div class="card">
     <div class="prog"><div class="bar"><i id="bar"></i></div><b id="progTxt">0 / 0</b></div>
     <div id="todoWrap"></div>
     <form class="add" id="addForm">
-      <label for="addInput" class="muted" hidden>新增項目</label>
-      <input id="addInput" type="text" placeholder="新增自己的待辦…" autocomplete="off">
-      <button type="submit">新增</button>
+      <label for="addInput" class="muted" hidden>New item</label>
+      <input id="addInput" type="text" placeholder="Add your own item…" autocomplete="off">
+      <button type="submit">Add</button>
     </form>
   </div>
 </section>
@@ -654,7 +647,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-stay" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24 L24 9 L40 24 V41 H8Z" fill="#F2A497" class="ink"/><rect x="20" y="29" width="8" height="12" rx="3" fill="#F6D27A" class="ink" stroke-width="2"/><path d="M5 25 L24 7 L43 25" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/><path d="M5 25 L24 7 L43 25" fill="none" class="ink"/></svg>
-    <h2>住宿資訊</h2><span class="en">Stay</span>
+    <h2>Where We Stay</h2><span class="en">Stay</span>
   </div>
   <article class="card stay" data-card="stay">
     <div class="stay-top">
@@ -670,18 +663,18 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
       </svg>
       <div style="min-width:0;flex:1">
         <h3 data-field="stay-name">Fairbanks Airbnb</h3>
-        <p class="muted">可住 15 人 · 12/20 – 21 入住</p>
+        <p class="muted">Sleeps 15 · check-in 12/20 – 21</p>
       </div>
-      <button class="edit-btn" type="button">編輯</button>
+      <button class="edit-btn" type="button">Edit</button>
     </div>
     <div class="fields">
-      <div class="field"><label>地址</label><span data-field="stay-addr">Near Kentshire Dr</span></div>
-      <div class="field"><label>入住</label><span data-field="stay-in">12/20 4:00 PM</span></div>
-      <div class="field"><label>退房</label><span data-field="stay-out">12/25 10:00 AM</span></div>
-      <div class="field"><label>房東聯絡</label><span data-field="stay-host">待填</span></div>
-      <div class="field"><label>Wi‑Fi</label><span data-field="stay-wifi">待填</span></div>
-      <div class="field"><label>門鎖密碼</label><span data-field="stay-code">待填</span></div>
-      <div class="field"><label>訂房代號</label><span data-field="stay-ref">待填</span></div>
+      <div class="field"><label>Address</label><span data-field="stay-addr">Near Kentshire Dr</span></div>
+      <div class="field"><label>Check-in</label><span data-field="stay-in">12/20 4:00 PM</span></div>
+      <div class="field"><label>Check-out</label><span data-field="stay-out">12/25 10:00 AM</span></div>
+      <div class="field"><label>Host contact</label><span data-field="stay-host">TBA</span></div>
+      <div class="field"><label>Wi‑Fi</label><span data-field="stay-wifi">TBA</span></div>
+      <div class="field"><label>Door code</label><span data-field="stay-code">TBA</span></div>
+      <div class="field"><label>Booking ref</label><span data-field="stay-ref">TBA</span></div>
     </div>
   </article>
 </section>
@@ -690,7 +683,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 <section id="v-tips" class="view" hidden>
   <div class="sec-head">
     <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 v40 M7 14 l34 20 M41 14 L7 34" class="ink" stroke-width="3"/><circle cx="24" cy="24" r="7" fill="#A8D3E6" class="ink" stroke-width="2.5"/></svg>
-    <h2>極光與禦寒小提醒</h2><span class="en">Tips</span>
+    <h2>Aurora &amp; Cold Tips</h2><span class="en">Tips</span>
   </div>
   <a class="card tracker" href="https://www.explorefairbanks.com/explore-the-area/aurora-season/aurora-tracker/" target="_blank" rel="noopener">
     <div class="tracker-bars" aria-hidden="true">
@@ -698,24 +691,24 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     </div>
     <div class="tracker-body">
       <p class="eyebrow">AURORA TRACKER</p>
-      <h3>現在看得到極光嗎？</h3>
-      <p>Explore Fairbanks 的即時極光追蹤，會依極光活動、天氣和日照，顯示 Fairbanks 現在看到極光的機會。</p>
-      <span class="mini-btn">打開即時極光追蹤 ↗</span>
+      <h3>Can we see the aurora right now?</h3>
+      <p>Explore Fairbanks runs a live aurora tracker that shows the current chance of seeing the lights, based on aurora activity, weather and daylight.</p>
+      <span class="mini-btn">Open the live aurora tracker ↗</span>
     </div>
   </a>
   <div class="tips">
-    <div class="tip"><h3><i style="--c:#B9DAA5"></i>看極光</h3>
-      <ul><li>常見時段約 22:00 – 02:00，晴朗無雲最重要。</li><li>出發前看一下極光預報和雲量。</li></ul>
-      <a class="link-btn" href="https://www.gi.alaska.edu/monitors/aurora-forecast" target="_blank" rel="noopener">UAF 極光預報 ↗</a>
+    <div class="tip"><h3><i style="--c:#B9DAA5"></i>Seeing the aurora</h3>
+      <ul><li>Best hours are usually 22:00 – 02:00. Clear skies matter most.</li><li>Check the aurora forecast and cloud cover before heading out.</li></ul>
+      <a class="link-btn" href="https://www.gi.alaska.edu/monitors/aurora-forecast" target="_blank" rel="noopener">UAF aurora forecast ↗</a>
     </div>
-    <div class="tip"><h3><i style="--c:#A8D3E6"></i>拍極光</h3>
-      <ul><li>參考：ISO 1600–3200、快門 5–15 秒、光圈開最大。</li><li>手機用夜間模式，放在腳架上拍。</li></ul>
+    <div class="tip"><h3><i style="--c:#A8D3E6"></i>Photographing it</h3>
+      <ul><li>Try ISO 1600–3200, a 5–15 second shutter and the widest aperture.</li><li>On a phone, use night mode with the phone on a tripod.</li></ul>
     </div>
-    <div class="tip"><h3><i style="--c:#F2A497"></i>超冷天氣</h3>
-      <ul><li>洋蔥式穿法：排汗內層＋保暖中層＋防風外層。</li><li>手機、行動電源怕冷，放貼身內袋。</li></ul>
+    <div class="tip"><h3><i style="--c:#F2A497"></i>Extreme cold</h3>
+      <ul><li>Dress in layers: a wicking base, a warm middle layer and a windproof shell.</li><li>Cold drains phones and power banks fast. Keep them in an inside pocket.</li></ul>
     </div>
-    <div class="tip"><h3><i style="--c:#F6D27A"></i>白天很短</h3>
-      <ul><li>冬至前後日照大約只有 3–4 小時，約 11 點天亮、下午 3 點天黑。</li><li>戶外活動盡量排在中午前後。</li></ul>
+    <div class="tip"><h3><i style="--c:#F6D27A"></i>Short days</h3>
+      <ul><li>Around the solstice there are only about 3–4 hours of daylight: light around 11 AM, dark by about 3 PM.</li><li>Plan outdoor activities around midday.</li></ul>
     </div>
   </div>
 </section>
@@ -756,35 +749,35 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     var body=(ICONS[n]||ICONS.spark).replace(/<(\w+)([^>]*?)class="([^"]*)"([^>]*?)class="([^"]*)"/g,'<$1$2class="$3 $5"$4');
     return '<svg viewBox="0 0 48 48" aria-hidden="true">'+body+'</svg>'}
 
-  var TAGS={plane:"✈︎ 飛機",van:"🚐 包車",walk:"👣 步行",sled:"🐕 狗拉雪橇",snowmo:"🛷 雪上摩托",tbd:"交通待定"};
+  var TAGS={plane:"✈︎ Flight",van:"🚐 Van",walk:"👣 Walk",sled:"🐕 Dog sled",snowmo:"🛷 Snowmobile",tbd:"Transport TBD"};
 
   /* ---------- 行程資料 ---------- */
   var DAYS=[
-    {date:"12/20",wk:"日",route:"d20",iso:"2026-12-20",color:C.mizu,pale:"var(--mizu-pale)",title:"抵達費爾班克斯",sub:"12/20 – 12/21 抵達費爾班克斯",items:[
-      {t:"抵達",name:"飛抵 Fairbanks（FAI）",note:"下飛機前先把羽絨衣、手套、毛帽穿好，機場外馬上就是零下。",tags:["plane"],ic:"alaska",anim:true}
+    {date:"12/20",wk:"Sun",route:"d20",iso:"2026-12-20",color:C.mizu,pale:"var(--mizu-pale)",title:"Arrive in Fairbanks",sub:"Everyone arrives 12/20 – 12/21",items:[
+      {t:"Arrive",name:"Fly into Fairbanks (FAI)",note:"",tags:["plane"],ic:"alaska",anim:true}
     ]},
-    {date:"12/21",wk:"一",route:"d21",iso:"2026-12-21",color:C.coral,pale:"var(--coral-pale)",title:"包車一日遊",sub:"包車 $2,000+／天 · 10:00 出發 – 01:00 回",items:[
-      {t:"10:00",name:"Airbnb 集合出發",note:"包車到 Airbnb 接人，全員到齊再出發。",tags:["van"],ic:"van",anim:true},
-      {t:"中午",name:"午餐",note:"餐廳待定。",tags:["van"],ic:"bowl",anim:true},
-      {t:"下午",name:"聖誕老人村",note:"位於 North Pole 小鎮的聖誕老人屋，可以寄聖誕卡、拍拐杖糖柱子。",tags:["van"],ic:"santa",must:true,anim:true},
-      {t:"下午",name:"Costco",note:"早餐食材、零食飲料、暖暖包、平安夜晚餐材料可以一起買。",tags:["van"],ic:"cart"},
-      {t:"傍晚",name:"回 Airbnb 休息",note:"",tags:["van"],ic:"house"},
-      {t:"晚上",name:"追極光",note:"包車載去遠離光害的地方。帶腳架、暖暖包、熱飲。",tags:["van"],ic:"aurora",must:true,anim:true},
-      {t:"01:00",name:"回到 Airbnb",note:"包車結束。",tags:["van"],ic:"moon"}
+    {date:"12/21",wk:"Mon",route:"d21",iso:"2026-12-21",color:C.coral,pale:"var(--coral-pale)",title:"Private Van Day",sub:"Private van $2,000+/day · 10:00 – 01:00",items:[
+      {t:"10:00",name:"Meet at the Airbnb",note:"",tags:["van"],ic:"van",anim:true},
+      {t:"Noon",name:"Lunch",note:"",tags:["van"],ic:"bowl",anim:true},
+      {t:"PM",name:"Santa Claus House",note:"",tags:["van"],ic:"santa",must:true,anim:true},
+      {t:"PM",name:"Costco",note:"",tags:["van"],ic:"cart"},
+      {t:"Dusk",name:"Rest at the Airbnb",note:"",tags:["van"],ic:"house"},
+      {t:"Night",name:"Aurora chasing along the way",note:"",tags:["van"],ic:"aurora",must:true,anim:true},
+      {t:"01:00",name:"Back to the Airbnb",note:"",tags:["van"],ic:"moon"}
     ]},
-    {date:"12/22",wk:"二",route:"d22x",game:true,iso:"2026-12-22",color:C.yam,pale:"var(--yamabuki-pale)",title:"雪上摩托・溫泉・極光",sub:"",items:[
-      {t:"13:30",name:"雪上摩托 30 分鐘",note:"",tags:["snowmo"],ic:"snowmo",must:true,anim:true},
-      {t:"15:00",name:"珍娜溫泉 Chena Hot Springs",note:"",tags:["van"],ic:"onsen",must:true,anim:true},
-      {t:"晚上",name:"Aurora Camp 看極光",note:"",tags:["van"],ic:"aurora",must:true,anim:true}
+    {date:"12/22",wk:"Tue",route:"d22x",game:true,iso:"2026-12-22",color:C.yam,pale:"var(--yamabuki-pale)",title:"Snowmobile · Hot Springs · Aurora",sub:"",items:[
+      {t:"13:30",name:"Snowmobiling (Rod's Alaskan)",note:"",tags:["snowmo"],ic:"snowmo",must:true,anim:true},
+      {t:"15:00",name:"Chena Hot Springs",note:"",tags:["van"],ic:"onsen",must:true,anim:true},
+      {t:"Night",name:"Aurora Camp",note:"",tags:["van"],ic:"aurora",must:true,anim:true}
     ]},
-    {date:"12/23",wk:"三",iso:"2026-12-23",color:C.waka,pale:"var(--card)",title:"雪地冒險日",sub:"活動費用 $160+／人",items:[
-      {t:"時間待定",name:"狗拉雪橇 30 分鐘",note:"坐在雪橇上穿越森林，記得戴好護目鏡和臉罩。",tags:["sled"],ic:"dog",must:true,anim:true},
-      {t:"晚上",name:"追極光",note:"",tags:["van"],ic:"aurora",must:true,anim:true}
+    {date:"12/23",wk:"Wed",route:"d23c",iso:"2026-12-23",color:C.waka,pale:"var(--card)",title:"Snow Adventure Day",sub:"Activities $160+ per person",items:[
+      {t:"13:45",name:"Dog Sledding (30 min)",note:"",tags:["sled"],ic:"dog",must:true,anim:true},
+      {t:"21:30",name:"Aurora cabin",note:"",tags:["van"],ic:"aurora",must:true,anim:true}
     ]},
-    {date:"12/24",wk:"四",iso:"2026-12-24",color:C.coral,pale:"var(--coral-pale)",title:"Christmas Eve",sub:"",items:[
-      {t:"早上",name:"早餐",tags:[],ic:"bowl",empty:true},
-      {t:"中午",name:"午餐",tags:[],ic:"bowl",empty:true},
-      {t:"晚上",name:"晚餐",tags:[],ic:"tree",empty:true}
+    {date:"12/24",wk:"Thu",iso:"2026-12-24",color:C.coral,pale:"var(--coral-pale)",title:"Christmas Eve",sub:"",items:[
+      {t:"AM",name:"Breakfast",tags:[],ic:"bowl",empty:true},
+      {t:"Noon",name:"Lunch",tags:[],ic:"bowl",empty:true},
+      {t:"Night",name:"Dinner",tags:[],ic:"tree",empty:true}
     ]}
   ];
 
@@ -797,12 +790,12 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     var b=document.createElement("button");
     b.type="button";b.className="tab";b.id="tab-"+i;b.setAttribute("role","tab");
     b.style.setProperty("--tabc",d.color);
-    b.innerHTML="<b>"+d.date+"</b><small>週"+d.wk+"</small>";
+    b.innerHTML="<b>"+d.date+"</b><small>"+d.wk+"</small>";
     b.addEventListener("click",function(){show(i,true)});
     tabsEl.appendChild(b);
   });
   tabsEl.addEventListener("keydown",function(e){
-    var cur=+(store.get("fbx-day",0));
+    var cur=+(store.get("fbxen-day",0));
     if(e.key==="ArrowRight"){show(Math.min(DAYS.length-1,cur+1),true);tabsEl.children[Math.min(DAYS.length-1,cur+1)].focus()}
     if(e.key==="ArrowLeft"){show(Math.max(0,cur-1),true);tabsEl.children[Math.max(0,cur-1)].focus()}
   });
@@ -812,31 +805,31 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     Array.prototype.forEach.call(tabsEl.children,function(t,j){t.setAttribute("aria-selected",j===i?"true":"false");t.tabIndex=j===i?0:-1});
     dayEl.setAttribute("aria-labelledby","tab-"+i);
     var uni=d.items.length>1&&d.items[0].tags.length&&d.items.every(function(it){return it.tags.join()===d.items[0].tags.join()})?d.items[0].tags:null;
-    var html='<div class="card day-head" style="--dayc:'+d.pale+'"><div class="stamp"><div><b>'+d.date+'</b><small>週'+d.wk+'</small></div></div><div style="min-width:0;display:flex;flex-direction:column;gap:4px"><h3>'+esc(d.title)+'</h3>'+(d.sub?'<p>'+esc(d.sub)+'</p>':'')+(uni?'<div class="tags">'+uni.map(function(t){return '<span class="tag t-'+t+'">'+TAGS[t]+'</span>'}).join("")+'</div>':'')+'</div></div>'+(d.items.length?'<ol class="timeline">':'');
+    var html='<div class="card day-head" style="--dayc:'+d.pale+'"><div class="stamp"><div><b>'+d.date+'</b><small>'+d.wk+'</small></div></div><div style="min-width:0;display:flex;flex-direction:column;gap:4px"><h3>'+esc(d.title)+'</h3>'+(d.sub?'<p>'+esc(d.sub)+'</p>':'')+(uni?'<div class="tags">'+uni.map(function(t){return '<span class="tag t-'+t+'">'+TAGS[t]+'</span>'}).join("")+'</div>':'')+'</div></div>'+(d.items.length?'<ol class="timeline">':'');
     d.items.forEach(function(it){
-      html+='<li class="tl'+(it.must?" must":"")+(it.empty?" empty":"")+'"><div class="tl-time">'+esc(it.t)+'</div><div class="card tl-card"><div class="tl-ic'+(it.anim?" anim":"")+'">'+icon(it.ic)+'</div><div class="tl-body">'+(uni?'':'<div class="tags">'+it.tags.map(function(t){return '<span class="tag t-'+t+'">'+TAGS[t]+'</span>'}).join("")+'</div>')+'<h4>'+esc(it.name)+(it.sugg?'<span class="sugg-tag">建議</span>':'')+'</h4>';
-      if(it.ideas){var picks=store.get("fbx-picks",{});html+='<div class="ideas">'+it.ideas.map(function(x){var on=!!picks[x];return '<button type="button" class="idea'+(on?" on":"")+'" aria-pressed="'+on+'" data-idea="'+esc(x)+'">'+(on?"✓ ":"")+esc(x)+'</button>'}).join("")+'</div>'}
+      html+='<li class="tl'+(it.must?" must":"")+(it.empty?" empty":"")+'"><div class="tl-time">'+esc(it.t)+'</div><div class="card tl-card"><div class="tl-ic'+(it.anim?" anim":"")+'">'+icon(it.ic)+'</div><div class="tl-body">'+(uni?'':'<div class="tags">'+it.tags.map(function(t){return '<span class="tag t-'+t+'">'+TAGS[t]+'</span>'}).join("")+'</div>')+'<h4>'+esc(it.name)+(it.sugg?'<span class="sugg-tag">Idea</span>':'')+'</h4>';
+      if(it.ideas){var picks=store.get("fbxen-picks",{});html+='<div class="ideas">'+it.ideas.map(function(x){var on=!!picks[x];return '<button type="button" class="idea'+(on?" on":"")+'" aria-pressed="'+on+'" data-idea="'+esc(x)+'">'+(on?"✓ ":"")+esc(x)+'</button>'}).join("")+'</div>'}
       html+='</div></div></li>';
     });
     if(d.items.length)html+='</ol>';
-    if(d.game)html+='<div class="card game"><div class="game-head"><h4>🛷 雪上摩托分組抽籤</h4><span>Just Kidding</span></div><div id="ladderBox"></div></div>';
-    if(d.route)html+='<div class="card mini-map"><div class="mini-head"><h4>今日路線</h4><a class="mini-btn" href="#map" data-route="'+d.route+'">放大看地圖</a></div><div class="mini-svg" id="miniSvg"></div><p class="mini-stops" id="miniStops"></p></div>';
+    if(d.game)html+='<div class="card game"><div class="game-head"><h4>🛷 Snowmobile Pair Draw</h4><span>Just Kidding</span></div><div id="ladderBox"></div></div>';
+    if(d.route)html+='<div class="card mini-map"><div class="mini-head"><h4>Today’s route</h4><a class="mini-btn" href="#map" data-route="'+d.route+'">Open full map</a></div><div class="mini-svg" id="miniSvg"></div><p class="mini-stops" id="miniStops"></p></div>';
     dayEl.innerHTML=html;
     if(renderMini)renderMini(d.route);
     if(d.game&&renderLadder)renderLadder();
     if(animate){dayEl.classList.remove("pop");void dayEl.offsetWidth;dayEl.classList.add("pop")}
-    store.set("fbx-day",i);
+    store.set("fbxen-day",i);
     var t=tabsEl.children[i];
     if(t&&animate){var l=t.offsetLeft-tabsEl.clientWidth/2+t.clientWidth/2;tabsEl.scrollTo({left:l,behavior:"smooth"})}
   }
   dayEl.addEventListener("click",function(e){
     var b=e.target.closest&&e.target.closest("[data-idea]");if(!b)return;
-    var k=b.getAttribute("data-idea"),picks=store.get("fbx-picks",{});
-    if(picks[k])delete picks[k];else picks[k]=true;store.set("fbx-picks",picks);
+    var k=b.getAttribute("data-idea"),picks=store.get("fbxen-picks",{});
+    if(picks[k])delete picks[k];else picks[k]=true;store.set("fbxen-picks",picks);
     var on=!!picks[k];b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.textContent=(on?"✓ ":"")+k;
   });
   // 旅途中自動跳到當天
-  var startIdx=store.get("fbx-day",0);
+  var startIdx=store.get("fbxen-day",0);
   var todayAK=new Date(Date.now()-9*3600e3).toISOString().slice(0,10);
   DAYS.forEach(function(d,i){if(d.iso===todayAK)startIdx=i});
   if(!(startIdx>=0&&startIdx<DAYS.length))startIdx=0;
@@ -848,20 +841,20 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
   function pad(n){return n<10?"0"+n:""+n}
   function tick(){
     var now=Date.now(),diff;
-    if(now<START){diff=START-now;cT.textContent="距離出發還有"}
-    else if(now<END){diff=END-now;cT.textContent="旅程進行中 🎄 距離聖誕節還有"}
-    else{cT.textContent="旅程結束了，聖誕快樂！";diff=0}
+    if(now<START){diff=START-now;cT.textContent="Countdown to the trip"}
+    else if(now<END){diff=END-now;cT.textContent="We're in Alaska 🎄 Christmas in"}
+    else{cT.textContent="The trip is over. Merry Christmas!";diff=0}
     var s=Math.floor(diff/1000);
     cD.textContent=Math.floor(s/86400);cH.textContent=pad(Math.floor(s%86400/3600));cM.textContent=pad(Math.floor(s%3600/60));cS.textContent=pad(s%60);
   }
   tick();setInterval(tick,1000);
 
   /* ---------- 可編輯卡片 ---------- */
-  var fields=store.get("fbx-fields-v4",{});
+  var fields=store.get("fbxen-fields-v4",{});
   document.querySelectorAll("[data-field]").forEach(function(el){
     var k=el.getAttribute("data-field");
     if(fields[k]!=null)el.textContent=fields[k];
-    el.addEventListener("blur",function(){fields[k]=el.textContent.trim();store.set("fbx-fields-v4",fields)});
+    el.addEventListener("blur",function(){fields[k]=el.textContent.trim();store.set("fbxen-fields-v4",fields)});
     el.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();el.blur()}});
   });
   document.querySelectorAll("[data-card]").forEach(function(card){
@@ -870,17 +863,17 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
       var on=!card.classList.contains("editing");
       card.classList.toggle("editing",on);
       card.querySelectorAll("[data-field]").forEach(function(el){el.contentEditable=on?"true":"false"});
-      btn.textContent=on?"完成":"編輯";
+      btn.textContent=on?"Done":"Edit";
       if(on){var f=card.querySelector("[data-field]");if(f)f.focus()}
     });
   });
 
   /* ---------- 待辦清單 ---------- */
   var GROUPS=[
-    {id:"pack",name:"行李打包",color:C.mizu,items:["羽絨外套＋防風褲","雪靴（耐寒 −30°C）","毛帽、圍脖、手套（兩層）","發熱衣褲、羊毛襪","暖暖包、腳底暖暖包","行動電源","保濕乳液、護唇膏"]},
-    {id:"go",name:"出發當天",color:C.waka,items:["ID","手機"]}
+    {id:"pack",name:"Packing",color:C.mizu,items:["Down jacket + wind pants","Snow boots (rated to −30°C)","Hat, neck warmer, two layers of gloves","Thermal base layers, wool socks","Hand and toe warmers","Power bank","Moisturizer, lip balm"]},
+    {id:"go",name:"Travel day",color:C.waka,items:["ID","Phone"]}
   ];
-  var todo=store.get("fbx-todo2",{done:{},custom:[]});
+  var todo=store.get("fbxen-todo2",{done:{},custom:[]});
   if(!todo.done)todo.done={};if(!todo.custom)todo.custom=[];
   var wrap=document.getElementById("todoWrap");
   function renderTodo(){
@@ -891,7 +884,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
       html+='<div class="todo-group" style="--gc:'+g.color+'"><h3>'+g.name+'</h3><ul class="todo">';
       list.forEach(function(it){
         total++;var on=!!todo.done[it.id];if(on)done++;
-        html+='<li><input type="checkbox" id="td-'+it.id+'" data-id="'+it.id+'"'+(on?" checked":"")+'><label for="td-'+it.id+'">'+esc(it.text)+'</label>'+(it.custom?'<button class="del" type="button" data-del="'+it.id+'" aria-label="刪除 '+esc(it.text)+'">×</button>':'')+'</li>';
+        html+='<li><input type="checkbox" id="td-'+it.id+'" data-id="'+it.id+'"'+(on?" checked":"")+'><label for="td-'+it.id+'">'+esc(it.text)+'</label>'+(it.custom?'<button class="del" type="button" data-del="'+it.id+'" aria-label="Delete '+esc(it.text)+'">×</button>':'')+'</li>';
       });
       html+='</ul></div>';
     });
@@ -899,64 +892,64 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     document.getElementById("bar").style.width=(total?done/total*100:0)+"%";
     document.getElementById("progTxt").textContent=done+" / "+total+(done===total&&total?" 🎉":"");
   }
-  wrap.addEventListener("change",function(e){var id=e.target.getAttribute("data-id");if(!id)return;if(e.target.checked)todo.done[id]=true;else delete todo.done[id];store.set("fbx-todo2",todo);renderTodo();var n=document.getElementById("td-"+id);if(n)n.focus()});
-  wrap.addEventListener("click",function(e){var id=e.target.getAttribute&&e.target.getAttribute("data-del");if(!id)return;todo.custom=todo.custom.filter(function(c){return c.id!==id});delete todo.done[id];store.set("fbx-todo2",todo);renderTodo()});
+  wrap.addEventListener("change",function(e){var id=e.target.getAttribute("data-id");if(!id)return;if(e.target.checked)todo.done[id]=true;else delete todo.done[id];store.set("fbxen-todo2",todo);renderTodo();var n=document.getElementById("td-"+id);if(n)n.focus()});
+  wrap.addEventListener("click",function(e){var id=e.target.getAttribute&&e.target.getAttribute("data-del");if(!id)return;todo.custom=todo.custom.filter(function(c){return c.id!==id});delete todo.done[id];store.set("fbxen-todo2",todo);renderTodo()});
   document.getElementById("addForm").addEventListener("submit",function(e){
     e.preventDefault();var inp=document.getElementById("addInput"),v=inp.value.trim();if(!v)return;
-    todo.custom.push({id:"c"+Date.now(),text:v,g:"pack"});store.set("fbx-todo2",todo);inp.value="";renderTodo();
+    todo.custom.push({id:"c"+Date.now(),text:v,g:"pack"});store.set("fbxen-todo2",todo);inp.value="";renderTodo();
   });
   renderTodo();
 
   /* ---------- 推薦 ---------- */
   function gmap(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q+" Fairbanks Alaska")}
   var RECS={
-    breakfast:{label:"早餐",ic:"bowl",items:[
-      {n:"The Cookie Jar",d:"老字號美式早餐，份量大，甜點也很有名。",tags:["坐著吃","早午餐"],q:"The Cookie Jar 1006 Cadillac Ct"},
-      {n:"Lulu's Bread and Bagels",d:"手作麵包和貝果，很適合外帶回 Airbnb 當早餐。",tags:["外帶","Old Chena Pump Rd"],q:"Lulu's Bread and Bagels",map:"pump"},
-      {n:"Sunrise Bagel & Espresso",d:"在地人很推的咖啡和貝果早餐三明治，得來速形式，包車出發前順路買。",tags:["得來速","多間分店"],q:"Sunrise Bagel and Espresso"},
-      {n:"Bakery Restaurant",d:"傳統坐下來吃的美式早餐店，鬆餅、蛋料理都有。",tags:["坐著吃"],q:"Bakery Restaurant"},
-      {n:"The Crepery",d:"市區的鹹甜可麗餅，早餐和午餐都適合。",tags:["市區","週一休"],q:"The Crepery 523 2nd Ave",map:"dt"},
-      {n:"Pump House 週日早午餐",d:"週日限定的自助式早午餐，河邊老房子很有氣氛。12/20 剛好是週日。",tags:["只有週日","要訂位"],q:"Pump House Restaurant Chena Pump Rd",map:"pump"}
+    breakfast:{label:"Breakfast",ic:"bowl",items:[
+      {n:"The Cookie Jar",d:"A long-running American breakfast spot with big portions. Known for desserts too.",tags:["Sit-down","Brunch"],q:"The Cookie Jar 1006 Cadillac Ct"},
+      {n:"Lulu's Bread and Bagels",d:"House-made bread and bagels. Easy to take back to the Airbnb for breakfast.",tags:["Takeout","Old Chena Pump Rd"],q:"Lulu's Bread and Bagels",map:"pump"},
+      {n:"Sunrise Bagel & Espresso",d:"A local favorite for coffee and bagel breakfast sandwiches. Drive-through, so grab some on the way out.",tags:["Drive-through","Several locations"],q:"Sunrise Bagel and Espresso"},
+      {n:"Bakery Restaurant",d:"Classic sit-down American breakfast with pancakes and eggs.",tags:["Sit-down"],q:"Bakery Restaurant"},
+      {n:"The Crepery",d:"Sweet and savory crepes downtown. Good for breakfast or lunch.",tags:["Downtown","Closed Mon"],q:"The Crepery 523 2nd Ave",map:"dt"},
+      {n:"Pump House Sunday Brunch",d:"A Sunday-only brunch buffet in a cozy old riverside building. 12/20 is a Sunday.",tags:["Sundays only","Book ahead"],q:"Pump House Restaurant Chena Pump Rd",map:"pump"}
     ]},
-    lunch:{label:"午餐",ic:"bowl",items:[
-      {n:"Big Daddy's BBQ",d:"市區橘色建築，招牌是牛胸肉，上過美國美食節目。出餐比較慢，時間要抓寬一點。",tags:["市區","烤肉"],q:"Big Daddy's BBQ",map:"dt"},
-      {n:"Thai House",d:"市區泰式餐廳，很多在地人心中的第一名。",tags:["市區","週日休"],q:"Thai House 412 5th Ave",map:"dt"},
-      {n:"Chowder House",d:"濃湯和三明治，冷天吃一碗很暖。",tags:["湯品"],q:"Chowder House"},
-      {n:"Pita Place",d:"中東料理，皮塔餅捲和沙拉，平價。",tags:["College Rd","週日、週一休"],q:"Pita Place 3300 College Rd"},
-      {n:"Aurora Mediterranean",d:"地中海料理，在地評價很好。",tags:["地中海"],q:"Aurora Mediterranean"}
+    lunch:{label:"Lunch",ic:"bowl",items:[
+      {n:"Big Daddy's BBQ",d:"The orange building downtown. Famous for brisket and featured on a US food show. Service is slow, so leave extra time.",tags:["Downtown","BBQ"],q:"Big Daddy's BBQ",map:"dt"},
+      {n:"Thai House",d:"Downtown Thai that many locals call the best in town.",tags:["Downtown","Closed Sun"],q:"Thai House 412 5th Ave",map:"dt"},
+      {n:"Chowder House",d:"Chowder and sandwiches. A warm bowl on a cold day.",tags:["Soup"],q:"Chowder House"},
+      {n:"Pita Place",d:"Affordable Middle Eastern food: pita wraps and salads.",tags:["College Rd","Closed Sun & Mon"],q:"Pita Place 3300 College Rd"},
+      {n:"Aurora Mediterranean",d:"Mediterranean food with strong local reviews.",tags:["Mediterranean"],q:"Aurora Mediterranean"}
     ]},
-    dinner:{label:"晚餐",ic:"tree",items:[
-      {n:"Turtle Club",d:"招牌是 prime rib 牛肋排，木屋裡掛滿聖誕燈。位在往 Cleary Summit 的路上，吃完可以直接去追極光。",tags:["Fox","只供晚餐","要訂位"],q:"Turtle Club 2098 Old Steese Hwy",map:"turtle"},
-      {n:"Pike's Landing",d:"河邊大餐廳，海鮮為主，全年營業，空間適合大團體。",tags:["Airport Way","全年營業"],q:"Pike's Landing 4438 Airport Way",map:"pike"},
-      {n:"Pump House",d:"河邊老式酒館餐廳，週一到週六供應晚餐。",tags:["Chena Pump Rd","要訂位"],q:"Pump House Restaurant Chena Pump Rd",map:"pump"},
-      {n:"Lemongrass Thai",d:"泰式料理加上阿拉斯加海鮮。",tags:["Old Chena Pump Rd","週日休"],q:"Lemongrass Thai Cuisine 388 Old Chena Pump Rd",map:"pump"},
-      {n:"East Ramp Wood-Fired Pizza",d:"機場跑道旁的窯烤披薩，可以邊吃邊看飛機。",tags:["機場旁","披薩"],q:"East Ramp Wood-Fired Pizza",map:"fai"},
-      {n:"Two Rivers Lodge",d:"Chena Hot Springs Rd 上的牛排海鮮餐廳，去珍娜溫泉時順路。",tags:["週一休","要訂位"],q:"Two Rivers Lodge Chena Hot Springs Rd",map:"chena"}
+    dinner:{label:"Dinner",ic:"tree",items:[
+      {n:"Turtle Club",d:"Known for prime rib in a log building strung with Christmas lights. It is on the way to Cleary Summit, so you can go aurora chasing right after.",tags:["Fox","Dinner only","Book ahead"],q:"Turtle Club 2098 Old Steese Hwy",map:"turtle"},
+      {n:"Pike's Landing",d:"A large riverside restaurant focused on seafood. Open year-round with room for big groups.",tags:["Airport Way","Open year-round"],q:"Pike's Landing 4438 Airport Way",map:"pike"},
+      {n:"Pump House",d:"An old-style riverside saloon. Dinner Monday to Saturday.",tags:["Chena Pump Rd","Book ahead"],q:"Pump House Restaurant Chena Pump Rd",map:"pump"},
+      {n:"Lemongrass Thai",d:"Thai cooking with Alaskan seafood.",tags:["Old Chena Pump Rd","Closed Sun"],q:"Lemongrass Thai Cuisine 388 Old Chena Pump Rd",map:"pump"},
+      {n:"East Ramp Wood-Fired Pizza",d:"Wood-fired pizza next to the runway. Watch planes while you eat.",tags:["By the airport","Pizza"],q:"East Ramp Wood-Fired Pizza",map:"fai"},
+      {n:"Two Rivers Lodge",d:"Steak and seafood on Chena Hot Springs Rd, on the way to the hot springs.",tags:["Closed Mon","Book ahead"],q:"Two Rivers Lodge Chena Hot Springs Rd",map:"chena"}
     ]},
-    trips:{label:"行程",ic:"spark",items:[
-      {n:"珍娜溫泉 + 極光冰雕博物館",d:"市區開車約 1 小時多。泡露天溫泉、參觀冰雕博物館和冰吧，冬天最適合。",tags:["半天以上","可順便追極光"],q:"Chena Hot Springs Resort",map:"chena"},
-      {n:"北方博物館 UA Museum of the North",d:"阿拉斯加自然與原住民文化，天象廳有極光影片。",tags:["室內","UAF 校園"],q:"University of Alaska Museum of the North",map:"uaf"},
-      {n:"麝香牛研究站 LARS",d:"看麝香牛和馴鹿，冬天也有導覽，戶外約 1 小時要穿暖。",tags:["UAF","動物"],q:"Large Animal Research Station",map:"lars"},
-      {n:"Running Reindeer Ranch 馴鹿散步",d:"跟馴鹿一起在森林裡散步，需事先預約。",tags:["要預約","動物"],q:"Running Reindeer Ranch"},
-      {n:"市區河邊散步 + Morris Thompson 文化中心",d:"認識阿薩巴斯卡原住民文化，沿 Chena 河看鹿角拱門、Love Alaska 拍照點。不要走到河面冰上。",tags:["市區","免費"],q:"Morris Thompson Cultural Center",map:"dt"},
-      {n:"Creamer's Field 雪地步道",d:"開闊草原步道，冬天可散步或越野滑雪。",tags:["戶外","免費"],q:"Creamer's Field Migratory Waterfowl Refuge",map:"creamer"},
-      {n:"Pioneer Park 踢雪橇",d:"Borealis Sparks 出租 kicksled，比滑雪容易上手，需預約。",tags:["要預約","戶外"],q:"Pioneer Park",map:"pioneer"},
-      {n:"Aurora Pointe 室內等極光",d:"在有暖氣的室內邊喝熱飲邊等極光，適合怕冷的人。",tags:["要預約","極光"],q:"Aurora Pointe"},
-      {n:"Fountainhead 古董車博物館",d:"修復的古董車和舊時代服裝展示。",tags:["室內"],q:"Fountainhead Antique Auto Museum"}
+    trips:{label:"Things to do",ic:"spark",items:[
+      {n:"Chena Hot Springs + Aurora Ice Museum",d:"A bit over an hour's drive. Soak in the outdoor springs and visit the ice museum and ice bar. Best in winter.",tags:["Half day+","Aurora chasing nearby"],q:"Chena Hot Springs Resort",map:"chena"},
+      {n:"UA Museum of the North",d:"Alaska nature and Native culture, plus an aurora show in the planetarium.",tags:["Indoors","UAF campus"],q:"University of Alaska Museum of the North",map:"uaf"},
+      {n:"Large Animal Research Station",d:"See musk oxen and reindeer. Winter tours run about an hour outdoors, so dress warmly.",tags:["UAF","Animals"],q:"Large Animal Research Station",map:"lars"},
+      {n:"Running Reindeer Ranch walk",d:"Walk through the forest with reindeer. Book ahead.",tags:["Book ahead","Animals"],q:"Running Reindeer Ranch"},
+      {n:"Riverside walk + Morris Thompson Cultural Center",d:"Learn about Athabascan culture, then follow the Chena River to the Antler Arch and the Love Alaska sign. Stay off the river ice.",tags:["Downtown","Free"],q:"Morris Thompson Cultural Center",map:"dt"},
+      {n:"Creamer's Field trails",d:"Open meadow trails for winter walks or cross-country skiing.",tags:["Outdoors","Free"],q:"Creamer's Field Migratory Waterfowl Refuge",map:"creamer"},
+      {n:"Kicksledding at Pioneer Park",d:"Borealis Sparks rents kicksleds, which are easier than skiing. Book ahead.",tags:["Book ahead","Outdoors"],q:"Pioneer Park",map:"pioneer"},
+      {n:"Wait for the aurora at Aurora Pointe",d:"Wait indoors with hot drinks until the lights appear. Good if you hate the cold.",tags:["Book ahead","Aurora"],q:"Aurora Pointe"},
+      {n:"Fountainhead Antique Auto Museum",d:"Restored antique cars and period fashion.",tags:["Indoors"],q:"Fountainhead Antique Auto Museum"}
     ]}
   };
-  var recTabs=document.getElementById("recTabs"), recList=document.getElementById("recList"), recKey=store.get("fbx-rec","breakfast");
+  var recTabs=document.getElementById("recTabs"), recList=document.getElementById("recList"), recKey=store.get("fbxen-rec","breakfast");
   if(!RECS[recKey])recKey="breakfast";
   Object.keys(RECS).forEach(function(k){
     var b=document.createElement("button");b.type="button";b.className="seg-btn";b.setAttribute("role","tab");b.dataset.k=k;
     b.innerHTML=icon(RECS[k].ic)+'<span>'+RECS[k].label+'</span>';
-    b.addEventListener("click",function(){recKey=k;store.set("fbx-rec",k);renderRecs(true)});
+    b.addEventListener("click",function(){recKey=k;store.set("fbxen-rec",k);renderRecs(true)});
     recTabs.appendChild(b);
   });
   function renderRecs(anim){
     Array.prototype.forEach.call(recTabs.children,function(b){b.setAttribute("aria-selected",b.dataset.k===recKey?"true":"false")});
     recList.innerHTML=RECS[recKey].items.map(function(r,i){
-      return '<article class="card rec"><div class="rec-no">'+(i+1)+'</div><div class="rec-body"><h3>'+esc(r.n)+'</h3><p>'+esc(r.d)+'</p><div class="tags">'+r.tags.map(function(t){return '<span class="tag t-plain">'+esc(t)+'</span>'}).join("")+'</div><div class="rec-act"><a class="mini-btn" href="'+gmap(r.q)+'" target="_blank" rel="noopener">Google 地圖 ↗</a>'+(r.map?'<a class="mini-btn alt" href="#map" data-goto="'+r.map+'">在行程地圖看</a>':'')+'</div></div></article>';
+      return '<article class="card rec"><div class="rec-no">'+(i+1)+'</div><div class="rec-body"><h3>'+esc(r.n)+'</h3><p>'+esc(r.d)+'</p><div class="tags">'+r.tags.map(function(t){return '<span class="tag t-plain">'+esc(t)+'</span>'}).join("")+'</div><div class="rec-act"><a class="mini-btn" href="'+gmap(r.q)+'" target="_blank" rel="noopener">Google Maps ↗</a>'+(r.map?'<a class="mini-btn alt" href="#map" data-goto="'+r.map+'">See on trip map</a>':'')+'</div></div></article>';
     }).join("");
     if(anim){recList.classList.remove("pop");void recList.offsetWidth;recList.classList.add("pop")}
   }
@@ -964,7 +957,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
   recList.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-goto]");if(a){pendingPlace=a.getAttribute("data-goto")}});
 
   /* ---------- 地圖 ---------- */
-  var ZOOMS={city:{w:-147.97,e:-147.66,n:64.885,s:64.80,label:"市區"},wide:{w:-148.05,e:-147.25,n:65.08,s:64.72,label:"大範圍"},west:{w:-148.42,e:-147.78,n:65.0,s:64.80,hidden:true},chena:{w:-148.0,e:-145.95,n:65.12,s:64.78,hidden:true},both:{w:-148.45,e:-145.95,n:65.12,s:64.76,hidden:true}};
+  var ZOOMS={city:{w:-147.97,e:-147.66,n:64.885,s:64.80,label:"Town"},wide:{w:-148.05,e:-147.25,n:65.08,s:64.72,label:"Wide"},west:{w:-148.42,e:-147.78,n:65.0,s:64.80,hidden:true},chena:{w:-148.0,e:-145.95,n:65.12,s:64.78,hidden:true},both:{w:-148.45,e:-145.95,n:65.12,s:64.76,hidden:true}};
   var EXT=ZOOMS.city,MW=400,MH=258;
   function setExt(z){EXT=ZOOMS[z];MH=Math.round(MW*(EXT.n-EXT.s)/((EXT.e-EXT.w)*Math.cos(64.85*Math.PI/180)));}
   function P(lon,lat){return [+((lon-EXT.w)/(EXT.e-EXT.w)*MW).toFixed(1),+((EXT.n-lat)/(EXT.n-EXT.s)*MH).toFixed(1)]}
@@ -988,32 +981,34 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
   var TANANA=[[-147.25,64.712],[-147.42,64.735],[-147.60,64.762],[-147.78,64.786],[-147.90,64.797],[-148.05,64.802]];
   var CATC={home:C.coral,trip:C.coral,food:C.yam,spot:C.waka,aurora:C.mizu,base:C.white};
   var PLACES=[
-    {id:"bnb",n:"我們的 Airbnb（Near Kentshire Dr）",cat:"home",lon:AIRBNB[0],lat:AIRBNB[1],d:"在 Chena Ridge 一帶，Near Kentshire Dr，圖上是大概位置。",q:"Kentshire Dr Fairbanks AK 99709"},
-    {id:"fai",n:"費爾班克斯機場 FAI",cat:"base",lon:-147.8561,lat:64.8151,d:"大家在 12/20–12/21 陸續抵達。East Ramp 窯烤披薩也在機場旁。",q:"Fairbanks International Airport"},
-    {id:"dt",n:"市區 Downtown",cat:"spot",lon:-147.716,lat:64.8435,d:"Morris Thompson 文化中心、Chena 河邊步道，Big Daddy's、Thai House、The Crepery 都在這一帶。",q:"Downtown Fairbanks"},
-    {id:"costco",n:"Costco",cat:"trip",lon:-147.6985,lat:64.8557,d:"12/21 包車行程：逛完聖誕老人屋後來這裡，買早餐、零食和暖暖包。",q:"Costco Fairbanks"},
-    {id:"santa",n:"聖誕老人屋（North Pole）",cat:"trip",lon:-147.3494,lat:64.7559,d:"12/21 包車行程。從市區沿 Richardson Hwy 往東南約 20–30 分鐘。",q:"Santa Claus House North Pole"},
-    {id:"cleary",n:"Cleary Summit",cat:"aurora",lon:-147.4317,lat:65.0567,d:"Steese Hwy 上的山頂，常見的追極光地點，光害少、視野開闊。",q:"Cleary Summit"},
-    {id:"turtle",n:"Turtle Club（Fox）",cat:"food",lon:-147.626,lat:64.957,d:"牛肋排晚餐，就在往 Cleary Summit 的路上。",q:"Turtle Club Fox"},
-    {id:"uaf",n:"北方博物館",cat:"spot",lon:-147.8423,lat:64.8586,d:"UAF 校園內，可以順便看阿拉斯加山脈。",q:"University of Alaska Museum of the North"},
-    {id:"lars",n:"麝香牛研究站 LARS",cat:"spot",lon:-147.866,lat:64.878,d:"看麝香牛和馴鹿，戶外導覽約 1 小時。",q:"Large Animal Research Station"},
-    {id:"creamer",n:"Creamer's Field",cat:"spot",lon:-147.738,lat:64.8631,d:"雪地步道，可散步或越野滑雪。",q:"Creamer's Field"},
-    {id:"pioneer",n:"Pioneer Park",cat:"spot",lon:-147.7745,lat:64.8389,d:"踢雪橇出租在園區內。",q:"Pioneer Park Fairbanks"},
-    {id:"pike",n:"Pike's Landing",cat:"food",lon:-147.838,lat:64.8228,d:"河邊大餐廳，適合 12 人聚餐，離 Airbnb 很近。",q:"Pike's Landing"},
-    {id:"pump",n:"Chena Pump Rd 餐廳區",cat:"food",lon:-147.803,lat:64.831,d:"Pump House、Lemongrass Thai、Lulu's 貝果都在這條路上，離 Airbnb 不遠。",q:"Pump House Restaurant Fairbanks"},
-    {id:"chena",n:"珍娜溫泉（往東約 60 英里）",cat:"spot",lon:-146.0556,lat:65.0531,d:"沿 Chena Hot Springs Rd 往東約 1 小時多。Two Rivers Lodge 在半路上。",q:"Chena Hot Springs Resort"},
-    {id:"camp",n:"Aurora Camp（Murphy Dome 附近）",cat:"aurora",lon:-148.21,lat:64.94,d:"12/22 晚上看極光的地方。山頂小木屋有大片窗戶，在 Murphy Dome 附近，圖上是大概位置。",q:"Aurora Camp 2710 McCall St Fairbanks"},
-    {id:"murphy",n:"Murphy Dome（往西北）",cat:"aurora",lon:-148.3555,lat:64.9523,d:"西北方的山頂，另一個常見的追極光地點。",q:"Murphy Dome"}
+    {id:"bnb",n:"Our Airbnb (near Kentshire Dr)",cat:"home",lon:AIRBNB[0],lat:AIRBNB[1],d:"In the Chena Ridge area, near Kentshire Dr. The pin is approximate.",q:"Kentshire Dr Fairbanks AK 99709"},
+    {id:"fai",n:"Fairbanks Airport (FAI)",cat:"base",lon:-147.8561,lat:64.8151,d:"Everyone arrives 12/20–12/21. East Ramp Pizza is right by the airport.",q:"Fairbanks International Airport"},
+    {id:"dt",n:"Downtown",cat:"spot",lon:-147.716,lat:64.8435,d:"Morris Thompson Cultural Center, the Chena riverwalk, Big Daddy's, Thai House and The Crepery are all here.",q:"Downtown Fairbanks"},
+    {id:"costco",n:"Costco",cat:"trip",lon:-147.6985,lat:64.8557,d:"12/21 van tour: stop here after Santa Claus House for breakfast food, snacks and hand warmers.",q:"Costco Fairbanks"},
+    {id:"santa",n:"Santa Claus House (North Pole)",cat:"trip",lon:-147.3494,lat:64.7559,d:"12/21 van tour. About 20–30 minutes southeast of downtown on the Richardson Hwy.",q:"Santa Claus House North Pole"},
+    {id:"cleary",n:"Cleary Summit",cat:"aurora",lon:-147.4317,lat:65.0567,d:"A summit on the Steese Hwy and a popular aurora spot, with little light pollution and wide views.",q:"Cleary Summit"},
+    {id:"turtle",n:"Turtle Club (Fox)",cat:"food",lon:-147.626,lat:64.957,d:"Prime rib dinner on the way to Cleary Summit.",q:"Turtle Club Fox"},
+    {id:"uaf",n:"Museum of the North",cat:"spot",lon:-147.8423,lat:64.8586,d:"On the UAF campus, with views of the Alaska Range.",q:"University of Alaska Museum of the North"},
+    {id:"lars",n:"Large Animal Research Station",cat:"spot",lon:-147.866,lat:64.878,d:"Musk oxen and reindeer. About an hour outdoors.",q:"Large Animal Research Station"},
+    {id:"creamer",n:"Creamer's Field",cat:"spot",lon:-147.738,lat:64.8631,d:"Snowy trails for walking or cross-country skiing.",q:"Creamer's Field"},
+    {id:"pioneer",n:"Pioneer Park",cat:"spot",lon:-147.7745,lat:64.8389,d:"Kicksled rentals are in the park.",q:"Pioneer Park Fairbanks"},
+    {id:"pike",n:"Pike's Landing",cat:"food",lon:-147.838,lat:64.8228,d:"Big riverside restaurant that fits 12, close to the Airbnb.",q:"Pike's Landing"},
+    {id:"pump",n:"Chena Pump Rd restaurants",cat:"food",lon:-147.803,lat:64.831,d:"Pump House, Lemongrass Thai and Lulu's bagels are all on this road, near the Airbnb.",q:"Pump House Restaurant Fairbanks"},
+    {id:"chena",n:"Chena Hot Springs (about 60 mi east)",cat:"spot",lon:-146.0556,lat:65.0531,d:"A bit over an hour east on Chena Hot Springs Rd. Two Rivers Lodge is on the way.",q:"Chena Hot Springs Resort"},
+    {id:"rods",n:"Rod's Alaskan (snowmobiles)",cat:"trip",lon:-147.42,lat:64.815,d:"Meeting point for snowmobiling at 13:30 on 12/22: Rod's Alaskan Guide Service, 3355 Repp Rd, North Pole. The pin is approximate.",q:"Rod's Alaskan Guide Service 3355 Repp Rd North Pole AK"},
+    {id:"camp",n:"Aurora Camp (near Murphy Dome)",cat:"aurora",lon:-148.21,lat:64.94,d:"Where we watch the aurora on 12/22: a hilltop cabin with big windows near Murphy Dome. The pin is approximate.",q:"Aurora Camp 2710 McCall St Fairbanks"},
+    {id:"murphy",n:"Murphy Dome (northwest)",cat:"aurora",lon:-148.3555,lat:64.9523,d:"A northwest summit and another popular aurora spot.",q:"Murphy Dome"}
   ];
   var toDt=[AIRBNB,[-147.93,64.836],[-147.95,64.845],[-147.92,64.851],[-147.84,64.847],[-147.775,64.842],[-147.716,64.8435]];
   var ROUTES={
-    d20:{label:"12/20 抵達",zoom:"city",pts:[[-147.8561,64.8151],[-147.83,64.822],[-147.84,64.826],[-147.87,64.828],[-147.89,64.829],AIRBNB],stops:["fai","bnb"],legs:["約 10 分鐘"]},
-    d22:{label:"12/23 Aurora Camp",zoom:"west",pts:[AIRBNB,[-147.93,64.836],[-147.95,64.845],[-147.92,64.851],[-147.875,64.857]].concat(ROADS.sheep.slice(1)).concat([[-148.12,64.93],[-148.21,64.94]]),stops:["bnb","camp"],legs:["約 30–40 分鐘"],note:"最後一段是山路，冬天路況不好會再慢一點。"},
-    d23:{label:"12/22 珍娜溫泉",zoom:"chena",pts:toDt.concat([[-147.702,64.856],[-147.695,64.875],[-147.68,64.895]]).concat(ROADS.chhs.slice(1)),stops:["bnb","dt","chena"],legs:["約 15 分鐘","約 1 小時 10 分鐘"],note:"單程約 1 小時 30 分鐘（約 60 英里）。冬天雪路要多留時間。"},
-    d22x:{label:"12/22 珍娜溫泉 + Aurora Camp",zoom:"both",pts:toDt.concat([[-147.702,64.856],[-147.695,64.875],[-147.68,64.895]]).concat(ROADS.chhs.slice(1)).concat(ROADS.chhs.slice(0,-1).reverse()).concat([[-147.695,64.875],[-147.702,64.856]]).concat(ROADS.college.slice().reverse()).concat(ROADS.sheep).concat([[-148.12,64.93],[-148.21,64.94]]),stops:["bnb","chena","camp"],legs:["約 1 小時 30 分鐘","約 2 小時"],note:"溫泉和 Aurora Camp 在 Fairbanks 的兩頭，從溫泉直接開過去約 2 小時，冬天雪路要多留時間。"},
-    d21:{label:"12/21 包車",zoom:"wide",pts:toDt.concat(ROADS.rich.slice(1,7)).concat(ROADS.rich.slice(0,6).reverse()).concat([[-147.702,64.856],[-147.6985,64.8557],[-147.702,64.856],[-147.716,64.8435]]).concat(toDt.slice(0,6).reverse()).concat(toDt.slice(1)).concat(ROADS.steese.slice(1)).concat(ROADS.steese.slice(0,8).reverse()).concat(toDt.slice().reverse()),stops:["bnb","dt","santa","costco","bnb","cleary"],legs:["約 15 分鐘","約 25 分鐘","約 25 分鐘","約 20 分鐘","約 45–50 分鐘"],note:"從 Cleary Summit 回 Airbnb 也約 45–50 分鐘。"}
+    d20:{label:"12/20 arrival",zoom:"city",pts:[[-147.8561,64.8151],[-147.83,64.822],[-147.84,64.826],[-147.87,64.828],[-147.89,64.829],AIRBNB],stops:["fai","bnb"],legs:["~10 min"]},
+    d22:{label:"12/23 Aurora Camp",zoom:"west",pts:[AIRBNB,[-147.93,64.836],[-147.95,64.845],[-147.92,64.851],[-147.875,64.857]].concat(ROADS.sheep.slice(1)).concat([[-148.12,64.93],[-148.21,64.94]]),stops:["bnb","camp"],legs:["~30–40 min"],note:"The last stretch is a hill road, so allow extra time in winter."},
+    d23:{label:"12/22 Chena Hot Springs",zoom:"chena",pts:toDt.concat([[-147.702,64.856],[-147.695,64.875],[-147.68,64.895]]).concat(ROADS.chhs.slice(1)),stops:["bnb","dt","chena"],legs:["~15 min","~1 hr 10 min"],note:"About 1 hr 30 min each way (about 60 miles). Allow extra time on snowy roads."},
+    d23c:{label:"12/23 Aurora cabin",zoom:"wide",pts:toDt.concat(ROADS.steese.slice(1)),stops:["bnb","dt","cleary"],legs:["~15 min","~35 min"],note:"Aurora viewing from the cabin at Cleary Summit, about 45–50 min each way from the Airbnb."},
+    d22x:{label:"12/22 Snowmobile · Hot springs · Aurora Camp",zoom:"both",pts:toDt.concat(ROADS.rich.slice(1,5)).concat([[-147.45,64.80],[-147.42,64.815],[-147.42,64.85],[-147.45,64.905]]).concat(ROADS.chhs.slice(3)).concat(ROADS.chhs.slice(0,-1).reverse()).concat([[-147.695,64.875],[-147.702,64.856]]).concat(ROADS.college.slice().reverse()).concat(ROADS.sheep).concat([[-148.12,64.93],[-148.21,64.94]]),stops:["bnb","rods","chena","camp"],legs:["~30 min","~1 hr 10 min","~2 hr"],note:"Snowmobiling starts at 13:30 and the hot springs at 15:00, with about an hour of driving in between, so timing is tight. The hot springs and Aurora Camp are on opposite sides of Fairbanks, about 2 hours apart. Allow extra time on snowy roads."},
+    d21:{label:"12/21 van tour",zoom:"wide",pts:toDt.concat(ROADS.rich.slice(1,7)).concat(ROADS.rich.slice(0,6).reverse()).concat([[-147.702,64.856],[-147.6985,64.8557],[-147.702,64.856],[-147.716,64.8435]]).concat(toDt.slice(0,6).reverse()).concat(toDt.slice(1)).concat(ROADS.steese.slice(1)).concat(ROADS.steese.slice(0,8).reverse()).concat(toDt.slice().reverse()),stops:["bnb","dt","santa","costco","bnb","cleary"],legs:["~15 min","~25 min","~25 min","~20 min","~45–50 min"],note:"The drive back from Cleary Summit to the Airbnb is also about 45–50 min."}
   };
-  var FILTERS=[{k:"all",l:"全部"},{k:"d20",l:"12/20 抵達"},{k:"d21",l:"12/21 包車路線"},{k:"d22x",l:"12/22 溫泉 + Aurora Camp"},{k:"food",l:"餐廳"},{k:"spot",l:"景點"},{k:"aurora",l:"極光點"}];
+  var FILTERS=[{k:"all",l:"All"},{k:"d20",l:"12/20 arrival"},{k:"d21",l:"12/21 van route"},{k:"d22x",l:"12/22 Snowmobile · Springs · Aurora"},{k:"d23c",l:"12/23 Aurora cabin"},{k:"food",l:"Food"},{k:"spot",l:"Sights"},{k:"aurora",l:"Aurora spots"}];
   var svgNS="http://www.w3.org/2000/svg", mapSvg=document.getElementById("mapSvg");
   function el(tag,attrs,parent){var e=document.createElementNS(svgNS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
   var routeLayer,markerLayer,vanLayer,vanG,curZoom=null;
@@ -1031,7 +1026,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     Object.keys(ROADS).forEach(function(k){el("path",{d:pathOf(ROADS[k]),fill:"none",stroke:"#FFFFFF","stroke-width":rw[1],"stroke-linecap":"round","stroke-linejoin":"round"},mapSvg)});
     function label(lon,lat,dx,dy,t,cls){var q=P(lon,lat);if(q[0]<-40||q[0]>MW+40||q[1]<-10||q[1]>MH+10)return;var e=el("text",{x:q[0]+dx,y:q[1]+dy,class:"map-label"+(cls?" "+cls:"")},mapSvg);e.textContent=t}
     if(z==="city"){
-      label(-147.72,64.84,-30,26,"Fairbanks 市區","big");
+      label(-147.72,64.84,-30,26,"Downtown","big");
       label(-147.92,64.83,-20,22,"Chena Ridge","big");
       label(-147.83,64.858,-10,-8,"UAF");
       label(-147.65,64.842,-70,-8,"Chena River","river");
@@ -1074,16 +1069,16 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     vanLayer.style.display="none";
   }
 
-  var mapFilter=store.get("fbx-mapf2","all"), zoomPref=store.get("fbx-zoom","city"), selected=null, pendingPlace=null, rafId=0;
+  var mapFilter=store.get("fbxen-mapf2","all"), zoomPref=store.get("fbxen-zoom","city"), selected=null, pendingPlace=null, rafId=0;
   if(!ZOOMS[zoomPref])zoomPref="city";
   var filterEl=document.getElementById("mapFilters"), zoomEl=document.getElementById("mapZoom"), cardEl=document.getElementById("placeCard"), listEl=document.getElementById("placeList");
-  FILTERS.forEach(function(f){var b=document.createElement("button");b.type="button";b.className="seg-btn";b.dataset.k=f.k;b.textContent=f.l;b.addEventListener("click",function(){mapFilter=f.k;store.set("fbx-mapf2",f.k);selected=null;if(ROUTES[f.k])zoomPref=ROUTES[f.k].zoom;else if(f.k==="aurora")zoomPref="wide";renderMap()});filterEl.appendChild(b)});
-  Object.keys(ZOOMS).forEach(function(z){if(ZOOMS[z].hidden)return;var b=document.createElement("button");b.type="button";b.className="zoom-btn";b.dataset.z=z;b.textContent=ZOOMS[z].label;b.addEventListener("click",function(){zoomPref=z;store.set("fbx-zoom",z);renderMap()});zoomEl.appendChild(b)});
+  FILTERS.forEach(function(f){var b=document.createElement("button");b.type="button";b.className="seg-btn";b.dataset.k=f.k;b.textContent=f.l;b.addEventListener("click",function(){mapFilter=f.k;store.set("fbxen-mapf2",f.k);selected=null;if(ROUTES[f.k])zoomPref=ROUTES[f.k].zoom;else if(f.k==="aurora")zoomPref="wide";renderMap()});filterEl.appendChild(b)});
+  Object.keys(ZOOMS).forEach(function(z){if(ZOOMS[z].hidden)return;var b=document.createElement("button");b.type="button";b.className="zoom-btn";b.dataset.z=z;b.textContent=ZOOMS[z].label;b.addEventListener("click",function(){zoomPref=z;store.set("fbxen-zoom",z);renderMap()});zoomEl.appendChild(b)});
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function isOut(p){var q=P(p.lon,p.lat);return q[0]<14||q[0]>MW-14||q[1]<14||q[1]>MH-14}
   function uniq(a){var o=[];a.forEach(function(x){if(o.indexOf(x)<0)o.push(x)});return o}
-  function seqText(stops,legs){var seen=[];var names=stops.map(function(id){var p=byId(id);if(seen.indexOf(id)>=0)return "回到 "+p.n.replace(/（.*?）/,"");seen.push(id);return seen.length+". "+p.n});return names.map(function(n,i){return '<span class="stop">'+esc(n)+'</span>'+(i<names.length-1?'<span class="leg">🚐 '+esc((legs&&legs[i])||"")+'</span>':"")}).join("")}
+  function seqText(stops,legs){var seen=[];var names=stops.map(function(id){var p=byId(id);if(seen.indexOf(id)>=0)return "Back to "+p.n.replace(/\s*\(.*?\)/,"");seen.push(id);return seen.length+". "+p.n});return names.map(function(n,i){return '<span class="stop">'+esc(n)+'</span>'+(i<names.length-1?'<span class="leg">🚐 '+esc((legs&&legs[i])||"")+'</span>':"")}).join("")}
   function byId(id){return PLACES.filter(function(p){return p.id===id})[0]}
   function visiblePlaces(){
     if(ROUTES[mapFilter])return uniq(ROUTES[mapFilter].stops).map(byId);
@@ -1121,13 +1116,13 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
       else el("circle",{r:"9.5",fill:CATC[p.cat],stroke:C.ink,"stroke-width":"2.2",opacity:out!==null?".85":"1"},inner);
       var t=el("text",{y:p.cat==="home"?"7":"3.6","text-anchor":"middle",class:"pin-no"},inner);t.textContent=i+1;
     });
-    listEl.innerHTML=places.map(function(p,i){return '<li><button type="button" class="place-btn'+(selected===p.id?" on":"")+'" data-id="'+p.id+'"><span class="pin-dot" style="background:'+CATC[p.cat]+'">'+(i+1)+'</span><span>'+esc(p.n)+'</span>'+(curZoom==="city"&&isOut(p)?'<span class="far">大範圍</span>':'')+'</button></li>'}).join("");
+    listEl.innerHTML=places.map(function(p,i){return '<li><button type="button" class="place-btn'+(selected===p.id?" on":"")+'" data-id="'+p.id+'"><span class="pin-dot" style="background:'+CATC[p.cat]+'">'+(i+1)+'</span><span>'+esc(p.n)+'</span>'+(curZoom==="city"&&isOut(p)?'<span class="far">Wide</span>':'')+'</button></li>'}).join("");
     var sp=byId(selected);
-    if(sp){cardEl.hidden=false;cardEl.innerHTML='<h3>'+esc(sp.n)+'</h3><p>'+esc(sp.d)+'</p><a class="mini-btn" href="'+gmap(sp.q)+'" target="_blank" rel="noopener">在 Google 地圖開啟 ↗</a>'}
+    if(sp){cardEl.hidden=false;cardEl.innerHTML='<h3>'+esc(sp.n)+'</h3><p>'+esc(sp.d)+'</p><a class="mini-btn" href="'+gmap(sp.q)+'" target="_blank" rel="noopener">Open in Google Maps ↗</a>'}
     else if(r){cardEl.hidden=false;cardEl.innerHTML='<h3>'+esc(r.label)+'</h3><p class="seq">'+seqText(r.stops,r.legs)+'</p>'+(r.note?'<p class="seq-note">'+esc(r.note)+'</p>':'')}
     else{cardEl.hidden=true;cardEl.innerHTML=""}
   }
-  function pick(id){selected=selected===id?null:id;var pp=byId(id),q=pp&&(function(){setExt(zoomPref);var r=P(pp.lon,pp.lat);if(curZoom)setExt(curZoom);return r})();if(selected&&q&&(q[0]<14||q[0]>MW-14||q[1]<14||q[1]>MH-14))zoomPref="wide";if(selected&&!visiblePlaces().some(function(p){return p.id===id})){mapFilter="all";store.set("fbx-mapf2","all")}renderMap()}
+  function pick(id){selected=selected===id?null:id;var pp=byId(id),q=pp&&(function(){setExt(zoomPref);var r=P(pp.lon,pp.lat);if(curZoom)setExt(curZoom);return r})();if(selected&&q&&(q[0]<14||q[0]>MW-14||q[1]<14||q[1]>MH-14))zoomPref="wide";if(selected&&!visiblePlaces().some(function(p){return p.id===id})){mapFilter="all";store.set("fbxen-mapf2","all")}renderMap()}
   mapSvg.addEventListener("click",function(e){var g=e.target.closest&&e.target.closest(".pin");if(g)pick(g.getAttribute("data-id"))});
   mapSvg.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){var g=e.target.closest&&e.target.closest(".pin");if(g){e.preventDefault();pick(g.getAttribute("data-id"))}}});
   listEl.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".place-btn");if(b)pick(b.getAttribute("data-id"))});
@@ -1139,7 +1134,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     cancelAnimationFrame(miniRaf);
     var box=document.getElementById("miniSvg");if(!box||!ROUTES[key])return;
     var r=ROUTES[key],saveExt=EXT,saveH=MH;setExt(r.zoom);
-    var svg=document.createElementNS(svgNS,"svg");svg.setAttribute("viewBox","0 0 "+MW+" "+MH);svg.setAttribute("role","img");svg.setAttribute("aria-label",r.label+"路線圖");
+    var svg=document.createElementNS(svgNS,"svg");svg.setAttribute("viewBox","0 0 "+MW+" "+MH);svg.setAttribute("role","img");svg.setAttribute("aria-label",r.label+" route map");
     el("rect",{width:MW,height:MH,fill:"#FFFCF0"},svg);
     el("path",{d:pathOf(TANANA),fill:"none",stroke:C.mizu,"stroke-width":r.zoom==="city"?"14":"9","stroke-linecap":"round","stroke-linejoin":"round"},svg);
     el("path",{d:pathOf(CHENA),fill:"none",stroke:C.mizu,"stroke-width":r.zoom==="city"?"8":"5","stroke-linecap":"round","stroke-linejoin":"round"},svg);
@@ -1170,7 +1165,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     EXT=saveExt;MH=saveH;
   };
   dayEl.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-route]");if(a){pendingRoute=a.getAttribute("data-route")}});
-  var curDay=DAYS[+store.get("fbx-day",0)]||DAYS[0];
+  var curDay=DAYS[+store.get("fbxen-day",0)]||DAYS[0];
   if(curDay.route)renderMini(curDay.route);
 
   /* ---------- 成員 ---------- */
@@ -1318,26 +1313,26 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     pts.push([lx(c),LBOT]);return {pts:pts,end:c};
   }
   var ladder=null;
-  try{var sv=JSON.parse(localStorage.getItem("fbx-ladder")||"null");if(sv&&sv.rungs&&sv.rungs.length===LROWS&&sv.slots.length===LCOLS)ladder=sv}catch(e){}
+  try{var sv=JSON.parse(localStorage.getItem("fbxen-ladder")||"null");if(sv&&sv.rungs&&sv.rungs.length===LROWS&&sv.slots.length===LCOLS)ladder=sv}catch(e){}
   if(!ladder)ladder=newLadder();
-  function saveLadder(){try{localStorage.setItem("fbx-ladder",JSON.stringify(ladder))}catch(e){}}
+  function saveLadder(){try{localStorage.setItem("fbxen-ladder",JSON.stringify(ladder))}catch(e){}}
   var ladderTimers=[];
   renderLadder=function(){
     var box=document.getElementById("ladderBox");if(!box)return;
     ladderTimers.forEach(clearTimeout);ladderTimers=[];
-    var h='<svg viewBox="0 0 '+LW+' '+LH+'" role="img" aria-label="雪上摩托分組爬梯子">';
+    var h='<svg viewBox="0 0 '+LW+' '+LH+'" role="img" aria-label="Snowmobile pairing ladder">';
     MEMBERS.forEach(function(m,i){h+='<line x1="'+lx(i)+'" y1="'+LTOP+'" x2="'+lx(i)+'" y2="'+LBOT+'" stroke="'+C.ink+'" stroke-width="2.4" stroke-linecap="round"/>'});
     ladder.rungs.forEach(function(row,r){row.forEach(function(on,c){if(on)h+='<line x1="'+lx(c)+'" y1="'+ly(r)+'" x2="'+lx(c+1)+'" y2="'+ly(r)+'" stroke="'+C.ink+'" stroke-width="2.4" stroke-linecap="round"/>'})});
     h+='<g id="ladderPaths"></g>';
     MEMBERS.forEach(function(m,i){
-      h+='<g class="lad-head" data-i="'+i+'" tabindex="0" role="button" aria-label="'+m.n+' 抽籤"><circle cx="'+lx(i)+'" cy="18" r="13" fill="'+m.bg+'" opacity=".55"/><g transform="translate('+lx(i)+' 19) scale(2)">'+miniHead(m)+'</g>';
+      h+='<g class="lad-head" data-i="'+i+'" tabindex="0" role="button" aria-label="'+m.n+' draw"><circle cx="'+lx(i)+'" cy="18" r="13" fill="'+m.bg+'" opacity=".55"/><g transform="translate('+lx(i)+' 19) scale(2)">'+miniHead(m)+'</g>';
       h+='<text x="'+lx(i)+'" y="40" class="lad-name" transform="rotate(90 '+lx(i)+' 40)">'+esc(m.n)+'</text></g>';
     });
     ladder.slots.forEach(function(g,s){
       h+='<g class="lad-slot" id="slot-'+s+'"><circle cx="'+lx(s)+'" cy="'+(LBOT+20)+'" r="12" fill="#FFF7E6" stroke="'+C.ink+'" stroke-width="2"/><text x="'+lx(s)+'" y="'+(LBOT+25)+'" text-anchor="middle" class="lad-q">?</text></g>';
     });
     h+='</svg>';
-    box.innerHTML='<div class="lad-svg">'+h+'</div><div class="lad-btns"><button type="button" class="btn" id="ladAll">✨ 全部揭曉</button><button type="button" class="btn alt" id="ladNew">🎲 重新洗牌</button></div><p class="lad-tip">點上面的人頭，看他會滑到哪一組。同組號碼的兩個人一起騎一台。</p><div class="lad-result" id="ladResult"></div>';
+    box.innerHTML='<div class="lad-svg">'+h+'</div><div class="lad-btns"><button type="button" class="btn" id="ladAll">✨ Reveal all</button><button type="button" class="btn alt" id="ladNew">🎲 Reshuffle</button></div><p class="lad-tip">Tap a face to see which group they slide into. The two people with the same number share a snowmobile.</p><div class="lad-result" id="ladResult"></div>';
     ladder.shown.forEach(function(i){drawTrace(i,false)});
     renderResult();
     document.getElementById("ladAll").onclick=function(){var k=0;MEMBERS.forEach(function(m,i){if(ladder.shown.indexOf(i)<0){(function(i,k){ladderTimers.push(setTimeout(function(){drawTrace(i,true)},reduce?0:k*450))})(i,k);k++}})};
@@ -1361,24 +1356,24 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
   function renderResult(){
     var el2=document.getElementById("ladResult");if(!el2)return;
     var groups={};ladder.shown.forEach(function(i){var g=ladder.slots[tracePath(ladder,i).end];(groups[g]=groups[g]||[]).push(MEMBERS[i].n)});
-    var html='';for(var g=0;g<LCOLS/2;g++){var names=groups[g]||[];html+='<div class="lad-pair" style="--gc:'+GCOL[g]+'"><b>第 '+(g+1)+' 組</b><span class="names">'+(names[0]?esc(names[0]):'？')+'<span class="amp">＋</span>'+(names[1]?esc(names[1]):'？')+'</span></div>'}
+    var html='';for(var g=0;g<LCOLS/2;g++){var names=groups[g]||[];html+='<div class="lad-pair" style="--gc:'+GCOL[g]+'"><b>Group '+(g+1)+'</b><span class="names">'+(names[0]?esc(names[0]):'?')+'<span class="amp">+</span>'+(names[1]?esc(names[1]):'?')+'</span></div>'}
     el2.innerHTML=html;
   }
   if(document.getElementById("ladderBox"))renderLadder();
   document.getElementById("members").innerHTML=MEMBERS.map(function(m,i){
-    return '<article class="card member" style="--mc:'+m.bg+';--d:'+(i*0.35)+'s"><div class="avatar">'+avSvg(m,m.n+" 的插圖",m.bg)+'</div><h3>'+esc(m.n)+'</h3>'+(m.tag?'<span class="m-tag">'+m.tag+'</span>':'')+'</article>';
+    return '<article class="card member" style="--mc:'+m.bg+';--d:'+(i*0.35)+'s"><div class="avatar">'+avSvg(m,m.n+" illustration",m.bg)+'</div><h3>'+esc(m.n)+'</h3>'+(m.tag?'<span class="m-tag">'+m.tag+'</span>':'')+'</article>';
   }).join("");
   document.getElementById("mystery").innerHTML=MYSTERY.map(function(m,i){
-    return '<button type="button" class="card member mystery" style="--d:'+(i*0.5)+'s" aria-label="隱藏版成員 '+(i+1)+'" data-hint="'+m.hint+'"><span class="lid" aria-hidden="true"></span><div class="avatar">'+avSvg(m,"隱藏版成員剪影","#C2BAB7")+'</div><h3>???</h3><span class="m-tag hint">點我搖搖看</span></button>';
+    return '<button type="button" class="card member mystery" style="--d:'+(i*0.5)+'s" aria-label="Mystery member '+(i+1)+'" data-hint="'+m.hint+'"><span class="lid" aria-hidden="true"></span><div class="avatar">'+avSvg(m,"Mystery member silhouette","#C2BAB7")+'</div><h3>???</h3><span class="m-tag hint">Tap to shake</span></button>';
   }).join("");
   document.getElementById("mystery").addEventListener("click",function(e){
     var b=e.target.closest&&e.target.closest(".mystery");if(!b)return;
     b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");
     var hn=b.querySelector(".hint");hn.textContent=b.getAttribute("data-hint");hn.classList.add("letter");
-    clearTimeout(b._t);b._t=setTimeout(function(){hn.textContent="點我搖搖看";hn.classList.remove("letter")},1800);
+    clearTimeout(b._t);b._t=setTimeout(function(){hn.textContent="Tap to shake";hn.classList.remove("letter")},1800);
   });
   /* ---------- 首頁捷徑 ---------- */
-  var QUICK=[{h:"#plan",l:"每日行程",ic:"van",c:C.coral},{h:"#recs",l:"吃什麼玩什麼",ic:"bowl",c:C.yam},{h:"#map",l:"行程地圖",ic:"aurora",c:C.mizu},{h:"#todo",l:"待辦清單",ic:"gift",c:C.waka}];
+  var QUICK=[{h:"#plan",l:"Daily Plan",ic:"van",c:C.coral},{h:"#recs",l:"Eat &amp; Explore",ic:"bowl",c:C.yam},{h:"#map",l:"Trip Map",ic:"aurora",c:C.mizu},{h:"#todo",l:"Checklist",ic:"gift",c:C.waka}];
   document.getElementById("quick").innerHTML=QUICK.map(function(q){return '<a class="q" href="'+q.h+'" style="--qc:'+q.c+'"><span class="q-ic">'+icon(q.ic)+'</span><span>'+q.l+'</span></a>'}).join("");
 
   /* ---------- 極光特效 ---------- */
@@ -1439,8 +1434,8 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
     Array.prototype.forEach.call(navLinks,function(a){if(a.getAttribute("href")==="#"+h){a.setAttribute("aria-current","page");try{var nl=a.parentNode;nl.scrollLeft=a.offsetLeft-nl.clientWidth/2+a.clientWidth/2}catch(e){}}else a.removeAttribute("aria-current")});
     try{window.scrollTo({top:0,behavior:"instant"})}catch(e){window.scrollTo(0,0)}
     cancelAnimationFrame(heroRaf);if(h==="home"){heroAur.size();if(reduce)heroAur.frame(2);else heroRaf=requestAnimationFrame(heroLoop)}
-    if(h!=="plan")cancelAnimationFrame(miniRaf);else{var cd=DAYS[+store.get("fbx-day",0)];if(cd&&cd.route)renderMini(cd.route)}
-    if(h==="map"&&pendingRoute){mapFilter=pendingRoute;zoomPref=ROUTES[pendingRoute].zoom;selected=null;pendingRoute=null;store.set("fbx-mapf2",mapFilter)}
+    if(h!=="plan")cancelAnimationFrame(miniRaf);else{var cd=DAYS[+store.get("fbxen-day",0)];if(cd&&cd.route)renderMini(cd.route)}
+    if(h==="map"&&pendingRoute){mapFilter=pendingRoute;zoomPref=ROUTES[pendingRoute].zoom;selected=null;pendingRoute=null;store.set("fbxen-mapf2",mapFilter)}
     if(h==="map"){if(pendingPlace){var id=pendingPlace;pendingPlace=null;selected=null;pick(id)}else renderMap()}
     else{cancelAnimationFrame(rafId)}
   }
@@ -1450,5 +1445,4 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft);padding-bottom:24p
 })();
 </script>
 
-</body>
-</html>
+</body></html>
